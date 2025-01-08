@@ -7,3 +7,22 @@ Welcome to the References wiki!
 [[Wire Gauges]]
 
 [[Tap Drill Chart]]
+
+{| class="wikitable sortable"
+  |-
+  |Col 1
+  |Col 2
+  |Col 3
+  |-
+  |3
+  |a
+  |tee
+  |-
+  |2
+  |c
+  |hot
+  |-
+  |5
+  |b
+  |apple
+  |}
